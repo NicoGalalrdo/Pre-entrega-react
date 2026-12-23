@@ -4,7 +4,7 @@ function App() {
 
   return (
     <main>
-      <h1>Mi ecommerce</h1>
+      <h1>Mi tienda</h1>
     </main>
   )
 }
